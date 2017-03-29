@@ -5,11 +5,11 @@
 ----------
 |RequestLogon|
 |:---|
-`{ "firstName": "Brett", "lastName":"McLaughlin", "email": "aaaa" }`
+`{ "this is a test": "test"}`
 ----------
 |ResponseLogon|
 |:---|
-`{ "firstName": "Brett", "lastName":"McLaughlin", "email": "aaaa" }`
+`{ "this is a test": "test"}`
 ## 登录
 |API| /user/login|
 |:---|:-----------|
